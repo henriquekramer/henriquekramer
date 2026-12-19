@@ -1,7 +1,7 @@
 **About me:**
 
-- 🔥 Frontend Developer & Production Engineer
-- 🔭 I’m working at [Hapvida Notredame]([https://wefit.com.br/](https://www.hapvida.com.br/site/))
+- 🔥 Full Stack Developer & Production Engineer
+- 🔭 I’m working at [Hapvida Notredame]((https://www.hapvida.com.br/site/))
 - 🚀  My skills are: **ReactJs, TypeScript, NextJs, NodeJs**
  
 ## 🛠 &nbsp;Tech Stack
